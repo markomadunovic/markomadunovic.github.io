@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apartmani Val — Boutique apartmani u Zadru</title>
+  <meta name="description" content="Apartmani Val u Zadru: tri boutique jedinice, 150 m od plaže, izravna rezervacija bez provizije.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;650&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#sadrzaj" data-i18n="skip">Preskoči na sadržaj</a>
+  <div class="topbar">
+    <div class="wrap">
+      <a href="../" data-i18n="back">← Svi demo projekti</a>
+      <span data-i18n="topPlace">Puntamika · Zadar</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="./">Apartmani Val <span data-i18n="brandSub">Zadar · Puntamika</span></a>
+      <nav class="nav-links" aria-label="Navigacija apartmana" data-i18n-aria="navAria">
+        <a href="#smjestaj" data-i18n="navStay">Smještaj</a>
+        <a href="#direktno" data-i18n="navDirect">Izravno</a>
+        <a href="#lokacija" data-i18n="navLocation">Lokacija</a>
+        <a href="#galerija" data-i18n="navGallery">Galerija</a>
+        <a href="#upit" data-i18n="navInquiry">Upit</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Jezik / Language">
+        <button type="button" data-lang="hr" class="active">HR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="btn btn-navy nav-cta" href="#upit" data-i18n="ctaInquiry">Pošalji upit</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobilni-izbornik" aria-label="Otvori izbornik" data-i18n-aria="menuOpen">☰</button>
+    </div>
+    <div class="wrap mobile-panel" id="mobilni-izbornik">
+      <a href="#smjestaj" data-i18n="navStay">Smještaj</a>
+      <a href="#direktno" data-i18n="navDirect">Izravno</a>
+      <a href="#lokacija" data-i18n="navLocation">Lokacija</a>
+      <a href="#galerija" data-i18n="navGallery">Galerija</a>
+      <a href="#upit" data-i18n="navInquiry">Upit</a>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="hero">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80" alt="Jadranska plaža u jutarnjem svjetlu" data-i18n-alt="altHero" width="1800" height="1200" onerror="this.classList.add('is-broken')">
+      <div class="wrap">
+        <p class="kicker" data-i18n="heroKicker">Zadar · 150 m od plaže</p>
+        <h1 data-i18n="heroTitle">Miris bora, kamen i more pred vratima.</h1>
+        <p class="lead" data-i18n="heroLead">Tri boutique apartmana na Puntamici. Rezervirate izravno, bez provizije portala, i dobivate domaćina koji odgovara isti dan.</p>
+        <div class="hero-actions">
+          <a class="btn btn-navy" href="#upit" data-i18n="heroCta">Provjeri slobodne termine</a>
+          <a class="btn btn-line" href="#smjestaj" style="color:#fff;border-color:rgba(255,255,255,.4)" data-i18n="heroSecondary">Pogledaj apartmane</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="smjestaj">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color:var(--olive)" data-i18n="stayKicker">Smještajne jedinice</p>
+          <h2 data-i18n="stayTitle">Tri apartmana, jasne sezonske cijene.</h2>
+          <p data-i18n="stayLead">Cijene su po noćenju, za cijeli apartman. Boravišna pristojba nije uključena.</p>
+        </div>
+        <div class="apartments">
+          <article class="apt">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80" alt="Studio Lavanda, spavaći dio" data-i18n-alt="altLavanda" width="1000" height="750" onerror="this.classList.add('is-broken')">
+            <div class="apt-body">
+              <h3>Studio Lavanda 2+1</h3>
+              <p data-i18n="lavandaDesc">Svijetli studio za par ili malu obitelj. Bračni krevet, kauč na razvlačenje i kuhinja uz blagovaonicu.</p>
+              <div class="meta">
+                <span class="chip" data-i18n="lavandaGuests">2+1 gosta</span>
+                <span class="chip">38 m²</span>
+                <span class="chip" data-i18n="balcony">Balkon</span>
+              </div>
+              <table class="rates">
+                <tr><td data-i18n="seasonLow">Niska sezona</td><td>75 €</td></tr>
+                <tr><td data-i18n="seasonMid">Srednja sezona</td><td>95 €</td></tr>
+                <tr><td data-i18n="seasonHigh">Visoka sezona</td><td>120 €</td></tr>
+              </table>
+              <p data-i18n="lavandaAmen">Klima, Wi-Fi, perilica, parking u dvorištu.</p>
+            </div>
+          </article>
+          <article class="apt">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80" alt="Apartman Maslina, dnevni boravak" data-i18n-alt="altMaslina" width="1000" height="750" onerror="this.classList.add('is-broken')">
+            <div class="apt-body">
+              <h3>Apartman Maslina 4</h3>
+              <p data-i18n="maslinaDesc">Dvosobni apartman za četvero. Odvojena spavaća soba, dnevni boravak i terasa s pogledom na vrt.</p>
+              <div class="meta">
+                <span class="chip" data-i18n="maslinaGuests">4 gosta</span>
+                <span class="chip">62 m²</span>
+                <span class="chip" data-i18n="terrace">Terasa</span>
+              </div>
+              <table class="rates">
+                <tr><td data-i18n="seasonLow">Niska sezona</td><td>110 €</td></tr>
+                <tr><td data-i18n="seasonMid">Srednja sezona</td><td>140 €</td></tr>
+                <tr><td data-i18n="seasonHigh">Visoka sezona</td><td>175 €</td></tr>
+              </table>
+              <p data-i18n="maslinaAmen">Dvije kupaonice, klima, Wi-Fi, roštilj uz vrt.</p>
+            </div>
+          </article>
+          <article class="apt">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80" alt="Penthouse More, otvoreni dnevni prostor" data-i18n-alt="altMore" width="1000" height="750" onerror="this.classList.add('is-broken')">
+            <div class="apt-body">
+              <h3>Penthouse More 4+2</h3>
+              <p data-i18n="moreDesc">Gornji kat s krovnom terasom. Dvije spavaće sobe, kauč za dvoje i pogled prema kanalu.</p>
+              <div class="meta">
+                <span class="chip" data-i18n="moreGuests">4+2 gosta</span>
+                <span class="chip">88 m²</span>
+                <span class="chip" data-i18n="seaView">Pogled na more</span>
+              </div>
+              <table class="rates">
+                <tr><td data-i18n="seasonLow">Niska sezona</td><td>150 €</td></tr>
+                <tr><td data-i18n="seasonMid">Srednja sezona</td><td>190 €</td></tr>
+                <tr><td data-i18n="seasonHigh">Visoka sezona</td><td>240 €</td></tr>
+              </table>
+              <p data-i18n="moreAmen">Krovna terasa, klima, Wi-Fi, dva parkirna mjesta.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="direktno">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color:var(--olive)" data-i18n="directKicker">Zašto rezervirati direktno</p>
+          <h2 data-i18n="directTitle">0% provizije. Ista cijena, više dogovora.</h2>
+          <p data-i18n="directLead">Na Bookingu i Airbnbju gost plaća naknadu platforme, a domaćin je dijeli s portalom. Ovdje razgovarate s nama.</p>
+        </div>
+        <div class="reasons">
+          <article class="reason">
+            <h3 data-i18n="reason1Title">Bez provizije</h3>
+            <p data-i18n="reason1Text">Cijena na ovoj stranici je konačna cijena noćenja. Nema dodatka za „uslugu platforme“.</p>
+          </article>
+          <article class="reason">
+            <h3 data-i18n="reason2Title">Fleksibilniji dolazak</h3>
+            <p data-i18n="reason2Text">Kasni dolazak, dječji krevetić ili raniji check-in dogovaramo porukom, ne kroz automatski obrazac portala.</p>
+          </article>
+          <article class="reason">
+            <h3 data-i18n="reason3Title">Isti apartman kao na fotografijama</h3>
+            <p data-i18n="reason3Text">Šaljemo točan raspored i upute za ulaz. Nema zamjene jedinice u zadnji čas.</p>
+          </article>
+          <article class="reason">
+            <h3 data-i18n="reason4Title">Odgovor isti dan</h3>
+            <p data-i18n="reason4Text">Upit pregledavamo osobno. Ako je termin slobodan, šaljemo ponudu s iznosom i uvjetima.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lokacija">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color:var(--olive)" data-i18n="locKicker">Lokacija i udaljenosti</p>
+          <h2 data-i18n="locTitle">Puntamika, tiha strana Zadra.</h2>
+          <p data-i18n="locLead">Kuća je u mirnoj ulici, dovoljno blizu mora za jutarnje kupanje i dovoljno daleko od noćne buke rive.</p>
+        </div>
+        <div class="distances">
+          <article class="dist"><h3 data-i18n="distBeachTitle">Plaža</h3><p data-i18n="distBeach">150 m, šljunak i beton, tuševi uz šetnicu.</p></article>
+          <article class="dist"><h3 data-i18n="distOldTitle">Stari grad</h3><p data-i18n="distOld">10 minuta automobilom ili 25 minuta šetnje uz more.</p></article>
+          <article class="dist"><h3 data-i18n="distParkTitle">Parking i Wi-Fi</h3><p data-i18n="distPark">Besplatan parking u dvorištu i Wi-Fi u svim jedinicama.</p></article>
+          <article class="dist"><h3 data-i18n="distAcTitle">Klima</h3><p data-i18n="distAc">Klima uređaj u svakom apartmanu, uključen u cijenu.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="galerija">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color:var(--olive)" data-i18n="galKicker">Galerija</p>
+          <h2 data-i18n="galTitle">Svjetlo, kamen i hladovina.</h2>
+        </div>
+        <div class="gallery">
+          <figure><img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=900&q=80" alt="Kuća uz more" data-i18n-alt="altGal1" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80" alt="Spavaća soba s prirodnim svjetlom" data-i18n-alt="altGal2" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80" alt="Dnevni boravak apartmana" data-i18n-alt="altGal3" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Terasa i vrt" data-i18n-alt="altGal4" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=900&q=80" alt="Kamene ulice uz Jadran" data-i18n-alt="altGal5" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80" alt="Pogled na more s obale" data-i18n-alt="altGal6" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recenzije">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker" style="color:var(--olive)" data-i18n="revKicker">Recenzije gostiju</p>
+          <h2 data-i18n="revTitle">Gosti se vraćaju zbog mira i dogovora.</h2>
+        </div>
+        <div class="reviews">
+          <article class="review">
+            <p data-i18n="rev1">„Studio je uredan, krevet udoban, a do plaže smo stigli za dvije minute. Domaćin je odgovorio isti dan.“</p>
+            <p><strong>Petra i Ivan</strong> · <span data-i18n="rev1From">Ljubljana</span></p>
+          </article>
+          <article class="review">
+            <p data-i18n="rev2">„Maslina nam je odgovarala s dvoje djece. Parking u dvorištu i hladovina na terasi — to smo i tražili.“</p>
+            <p><strong>Markus H.</strong> · <span data-i18n="rev2From">Graz</span></p>
+          </article>
+          <article class="review">
+            <p data-i18n="rev3">„Penthouse ima pravi pogled, ne ‘djelomični’. Doručak smo nosili na krov i ostajali do zalaska.“</p>
+            <p><strong>Elena V.</strong> · <span data-i18n="rev3From">Milano</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="upit">
+      <div class="wrap inquiry">
+        <div>
+          <p class="kicker" style="color:var(--olive)" data-i18n="inqKicker">Upit za rezervaciju</p>
+          <h2 data-i18n="inqTitle">Pošaljite datume, javljamo se s ponudom.</h2>
+          <p data-i18n="inqLead">Ovo je demo obrazac. Nakon slanja vidjet ćete sažetak upita na odabranom jeziku. Podaci se ne šalju na poslužitelj.</p>
+        </div>
+        <form id="inquiry-form">
+          <div class="form-row">
+            <label><span data-i18n="labelIn">Dolazak</span>
+              <input type="date" name="dolazak" required>
+            </label>
+            <label><span data-i18n="labelOut">Odlazak</span>
+              <input type="date" name="odlazak" required>
+            </label>
+          </div>
+          <label><span data-i18n="labelApt">Apartman</span>
+            <select name="apartman" required>
+              <option value="" data-i18n="optChoose">Odaberite apartman</option>
+              <option value="lavanda">Studio Lavanda 2+1</option>
+              <option value="maslina">Apartman Maslina 4</option>
+              <option value="more">Penthouse More 4+2</option>
+            </select>
+          </label>
+          <label><span data-i18n="labelGuests">Broj gostiju</span>
+            <input type="number" name="gosti" min="1" max="6" value="2" required>
+          </label>
+          <div class="form-row">
+            <label><span data-i18n="labelName">Ime i prezime</span>
+              <input type="text" name="ime" autocomplete="name" required>
+            </label>
+            <label><span data-i18n="labelEmail">E-mail</span>
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+          </div>
+          <label><span data-i18n="labelNote">Napomena</span>
+            <textarea name="napomena" data-i18n-placeholder="notePh" placeholder="Kasni dolazak, dječji krevetić…"></textarea>
+          </label>
+          <button class="btn btn-navy" type="submit" data-i18n="submit">Pošalji upit</button>
+          <div class="confirm" id="inquiry-confirm" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span data-i18n="footer">Apartmani Val · demo stranica · Puntamika, Zadar</span>
+      <a href="../" data-i18n="back">← Svi demo projekti</a>
+    </div>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>
