@@ -7,4 +7,4 @@ Statična stranica za GitHub Pages. Datoteke se poslužuju iz korijena grane `ma
 - `apartmani/` — demo Apartmani Val
 - `404.html` — stranica za nepostojeće adrese
 
-Kontakt na početnoj (e-mail i WhatsApp) označen je za jednostavnu izmjenu.
+Kontakt na početnoj: e-mail, WhatsApp i telefon.
