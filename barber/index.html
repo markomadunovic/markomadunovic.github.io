@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brada &amp; Škare — Barbershop i muški frizerski salon, Trešnjevka, Zagreb</title>
+  <meta name="description" content="Brada &amp; Škare, barbershop na Trešnjevci. Muško šišanje, uređivanje brade i hot towel brijanje. Ozaljska ulica, Zagreb.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Playfair+Display:wght@500;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <div class="topbar">
+    <div class="wrap">
+      <a href="../">← Svi demo projekti</a>
+      <span>Ozaljska ulica · Trešnjevka · Zagreb</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="./">Brada &amp; Škare <span>Barbershop · Zagreb</span></a>
+      <nav class="nav-links" aria-label="Navigacija salona">
+        <a href="#cjenik">Cjenik</a>
+        <a href="#tim">Tim</a>
+        <a href="#galerija">Galerija</a>
+        <a href="#recenzije">Recenzije</a>
+        <a href="#posjet">Posjet</a>
+      </nav>
+      <button class="btn btn-brass nav-cta" type="button" data-open-booking>Rezerviraj termin</button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobilni-izbornik" aria-label="Otvori izbornik">☰</button>
+    </div>
+    <div class="wrap mobile-panel" id="mobilni-izbornik">
+      <a href="#cjenik">Cjenik</a>
+      <a href="#tim">Tim</a>
+      <a href="#galerija">Galerija</a>
+      <a href="#recenzije">Recenzije</a>
+      <a href="#posjet">Posjet</a>
+      <a href="#rezervacija" data-open-booking>Rezerviraj termin</a>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="hero">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=80" alt="Barber šiša klijenta u salonu" width="1800" height="1200" onerror="this.classList.add('is-broken')">
+      <div class="wrap">
+        <p class="kicker">Trešnjevka · od 2016.</p>
+        <h1>Šišanje koje drži oblik i nakon tjedan dana.</h1>
+        <p class="lead">Muški salon u Ozaljskoj. Klasično šišanje, fade, brada i brijanje vrućim ručnikom — bez žurbe i bez naručivanja preko posrednika.</p>
+        <div class="hero-actions">
+          <button class="btn btn-brass" type="button" data-open-booking>Rezerviraj termin</button>
+          <a class="btn btn-line" href="tel:+38514567890">Nazovi salon</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cjenik">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Cjenik usluga</p>
+          <h2>Cijene u eurima, bez skrivenih dodataka.</h2>
+          <p>Trajanje je okvirno. Ako dolazite prvi put, recite nam kakav rez nosite — ostalo dogovorimo na stolici.</p>
+        </div>
+        <div class="price-list">
+          <div class="price-row">
+            <div>
+              <strong>Muško šišanje</strong>
+              <p>Pranje, šišanje škarama ili mašinicom, stiliziranje. 35 min.</p>
+            </div>
+            <strong>18 €</strong>
+          </div>
+          <div class="price-row">
+            <div>
+              <strong>Fade</strong>
+              <p>Prijelaz s kože ili niske nule, precizan rub. 40 min.</p>
+            </div>
+            <strong>20 €</strong>
+          </div>
+          <div class="price-row">
+            <div>
+              <strong>Šišanje + brada</strong>
+              <p>Komplet: rez, oblikovanje brade i završni balzam. 55 min.</p>
+            </div>
+            <strong>28 €</strong>
+          </div>
+          <div class="price-row">
+            <div>
+              <strong>Uređivanje brade</strong>
+              <p>Linija, dužina i njega. 25 min.</p>
+            </div>
+            <strong>14 €</strong>
+          </div>
+          <div class="price-row">
+            <div>
+              <strong>Hot towel brijanje</strong>
+              <p>Vrući ručnik, pjena, britva i umirujući losion. 35 min.</p>
+            </div>
+            <strong>16 €</strong>
+          </div>
+          <div class="price-row">
+            <div>
+              <strong>Dječje šišanje</strong>
+              <p>Do 12 godina. 25 min.</p>
+            </div>
+            <strong>12 €</strong>
+          </div>
+          <div class="price-row">
+            <div>
+              <strong>Sijede / kamuflaža</strong>
+              <p>Blago zatamnjenje brade ili sljepoočnica. 20 min.</p>
+            </div>
+            <strong>15 €</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="tim">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Naš tim</p>
+          <h2>Tri stolice, isti dogovor: miran rad i čist rez.</h2>
+        </div>
+        <div class="team">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=80" alt="Luka Horvat u barbershopu" width="900" height="1100" onerror="this.classList.add('is-broken')">
+            <div class="card-body">
+              <h3>Luka Horvat</h3>
+              <p>Vlasnik. Klasični rezovi i brijanje. U zanatu od 2012.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=80" alt="Ivan Babić radi fade" width="900" height="1100" onerror="this.classList.add('is-broken')">
+            <div class="card-body">
+              <h3>Ivan Babić</h3>
+              <p>Fade, tekstura i kraći rezovi. Najtraženiji termini subotom.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=80" alt="Marko Perić uređuje bradu" width="900" height="1100" onerror="this.classList.add('is-broken')">
+            <div class="card-body">
+              <h3>Marko Perić</h3>
+              <p>Brada i hot towel. Strpljiv s djecom i prvim dolascima.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galerija">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Galerija radova</p>
+          <h2>Rezovi iz salona, ne iz kataloga.</h2>
+        </div>
+        <div class="gallery">
+          <figure><img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=900&q=80" alt="Završeni muški rez" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=900&q=80" alt="Alati na brijačkoj stanici" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=900&q=80" alt="Uređivanje brade britvom" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=900&q=80" alt="Klijent u brijačkoj stolici" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1503951458645-643d53bfd90f?auto=format&fit=crop&w=900&q=80" alt="Detalj šišanja mašinicom" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=80" alt="Unutrašnjost salona Brada i Škare" width="900" height="700" onerror="this.classList.add('is-broken')"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="recenzije">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Recenzije klijenata</p>
+          <h2>Što kažu ljudi iz kvarta.</h2>
+        </div>
+        <div class="reviews">
+          <article class="card review">
+            <div class="stars" aria-label="Ocjena 5 od 5">★★★★★</div>
+            <p>„Dođem jednom mjesečno i uvijek izađem s istim oblikom. Luka ne žuri i ne nudi deset proizvoda na izlazu.“</p>
+            <p><strong>Tomislav R.</strong> · Trešnjevka</p>
+          </article>
+          <article class="card review">
+            <div class="stars" aria-label="Ocjena 5 od 5">★★★★★</div>
+            <p>„Fade kod Ivana drži liniju i nakon deset dana. Termin sam dogovorio isti tjedan, bez čekanja od mjesec dana.“</p>
+            <p><strong>Dario M.</strong> · Knežija</p>
+          </article>
+          <article class="card review">
+            <div class="stars" aria-label="Ocjena 5 od 5">★★★★★</div>
+            <p>„Sina sam doveo prvi put. Marko je bio miran, objasnio mu svaki korak i nismo izašli s ‘iznenađenjem’ na šiškama.“</p>
+            <p><strong>Ana K.</strong> · Jarun</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="posjet">
+      <div class="wrap visit">
+        <div>
+          <p class="kicker">Radno vrijeme i lokacija</p>
+          <h2>Ozaljska ulica, Trešnjevka.</h2>
+          <p class="lead">Salon je u prizemlju, ulaz s ulice. Parking uz Ozaljsku je često slobodan nakon 17 sati; tramvaj staje na Tratinskoj.</p>
+          <table class="hours">
+            <tbody>
+              <tr><td>Ponedjeljak – petak</td><td>09:00 – 20:00</td></tr>
+              <tr><td>Subota</td><td>09:00 – 16:00</td></tr>
+              <tr><td>Nedjelja</td><td>Zatvoreno</td></tr>
+            </tbody>
+          </table>
+          <div class="contact-actions">
+            <a class="btn btn-brass" href="tel:+38514567890">Nazovi 01 456 7890</a>
+            <a class="btn btn-line" href="https://wa.me/385914567890" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-line" href="https://maps.google.com/?q=Ozaljska+ulica,+Zagreb" rel="noopener noreferrer">Otvori kartu</a>
+          </div>
+        </div>
+        <iframe class="map" title="Karta: Ozaljska ulica, Trešnjevka, Zagreb" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Ozaljska%20ulica%2C%20Zagreb&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Brada &amp; Škare · demo stranica</span>
+      <a href="../">← Svi demo projekti</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="booking-modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+      <header>
+        <div>
+          <p class="kicker">Zahtjev za termin</p>
+          <h2 id="booking-title">Odaberite uslugu i vrijeme</h2>
+        </div>
+        <button class="close-btn" type="button" data-close-booking aria-label="Zatvori">×</button>
+      </header>
+      <form id="booking-form">
+        <label>Usluga
+          <select name="usluga" required>
+            <option value="">Odaberite uslugu</option>
+            <option>Muško šišanje — 18 €</option>
+            <option>Fade — 20 €</option>
+            <option>Šišanje + brada — 28 €</option>
+            <option>Uređivanje brade — 14 €</option>
+            <option>Hot towel brijanje — 16 €</option>
+            <option>Dječje šišanje — 12 €</option>
+          </select>
+        </label>
+        <label>Barber
+          <select name="barber" required>
+            <option value="">Odaberite barbera</option>
+            <option>Luka Horvat</option>
+            <option>Ivan Babić</option>
+            <option>Marko Perić</option>
+            <option>Prvi slobodan</option>
+          </select>
+        </label>
+        <div class="form-row">
+          <label>Datum
+            <input type="date" name="datum" required>
+          </label>
+          <label>Termin
+            <select name="termin" required>
+              <option value="">Odaberite termin</option>
+              <option>09:00</option>
+              <option>10:00</option>
+              <option>11:00</option>
+              <option>12:00</option>
+              <option>13:30</option>
+              <option>15:00</option>
+              <option>16:30</option>
+              <option>18:00</option>
+              <option>19:00</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Ime i prezime
+            <input type="text" name="ime" autocomplete="name" required>
+          </label>
+          <label>Mobitel
+            <input type="tel" name="mobitel" autocomplete="tel" required placeholder="091 000 0000">
+          </label>
+        </div>
+        <button class="btn btn-brass" type="submit">Pošalji zahtjev</button>
+        <div class="summary" id="booking-summary" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
